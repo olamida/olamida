@@ -21,7 +21,7 @@ Everything is simulation; none of it is hardware evidence yet (see `HARDWARE_PLA
 ## What this portfolio does not yet show (say so in applications)
 * No hardware measurements: all power, latency and acoustic values are modelled. The Silicon Labs EFR32MG21 and MG24 boards are the route to the first measured results.
 * No SLAM or visual-inertial pipeline, no ROS 2 or PX4 integration, no CARLA or Gazebo scenario, no post-quantum cryptography.
-* No peer-reviewed publication. A single well-scoped preprint is the next artefact (see `SCHOLARSHIP_STRATEGY.md`).
+* No peer-reviewed publication. A single well-scoped preprint is the next artefact.
 
 ## Method that every repository follows
 Named published methods as the baseline; a seeded experiment; every README number copied from a CSV; a Limitations section; tests that include at least one that would catch a wrong result.
