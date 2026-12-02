@@ -1,5 +1,3 @@
-<!-- GitHub profile README: create a public repo named exactly like your username (olamida) and put this file in it as README.md -->
-
 # Yusuf Ndanusa Yahaya
 
 **Decentralized coordination for ground + aerial autonomous systems: resource-constrained, communication-degraded, safety-critical.**
