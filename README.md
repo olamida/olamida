@@ -1,4 +1,4 @@
-<!-- GitHub profile README: public repo named exactly like the username (olamida). -->
+<!-- GitHub profile README: create a public repo named exactly like your username (olamida) and put this file in it as README.md -->
 
 # Yusuf Ndanusa Yahaya
 
@@ -37,24 +37,19 @@ Decentralized **Spatio-Temporal Corridor** negotiation for mixed ground and aeri
 | ✅ v0.1 | `iot-energy-lab` | How much battery life does an adaptive reporting policy (portable C, 218 B on Cortex-M33) buy, and what does it cost in latency and accuracy? |
 | ✅ v0.1 | `mesh-routing-sim` | How do routing metrics trade delivery, energy and lifetime in a lossy low-power mesh? |
 | ✅ v0.1 | `rtos-sched-lab` | Do textbook real-time scheduling results survive a simulation check? |
-| ⏳ | `grid-edge-theft-detection` | How small can an edge model for non-technical-loss detection be? |
+| ✅ v0.1 | `riscv-iss-lab` | How do compiler flags and cache size change cost on a simulated RV32IM core? |
+| ✅ v0.1 | `tinyml-edge-lab` | How few bits can a tiny neural net use on a microcontroller, and does QAT beat PTQ? |
+| ✅ v0.1 | `ota-power-loss-lab` | Which firmware-update designs survive power loss at every flash operation? |
+| ✅ v0.1 | `grid-edge-theft-detection` | Which detector finds energy theft on a feeder, how many inspections does it save, and how small can the model be? |
+| ✅ v0.1 | `gps-denied-nav-lab` | How fast does navigation drift without GNSS, and can a monitor catch slow spoofing? |
+| ✅ v0.1 | `counter-uav-acoustic-lab` | How far can a cheap acoustic node detect a small drone without firing on vehicles and birds? |
+| ✅ v0.1 | `intermittent-compute-lab` | Which checkpoint policy lets a batteryless node finish its job with the right answer? |
 
 ---
 
-## Skills demonstrated
+## Research theme
 
-Each skill below is backed by a public repository with code, seeded results and a documented limitations section.
-
-| Skill | Repository that proves it |
-|---|---|
-| Decentralized multi-agent planning & negotiation | [`stc-corridors`](https://github.com/olamida/stc-corridors), [`stc-multi-vehicle-coordination`](https://github.com/olamida/stc-multi-vehicle-coordination) |
-| Multi-agent patrol & task allocation | [`pipeline-patrol-swarm`](https://github.com/olamida/pipeline-patrol-swarm) |
-| Verification, runtime monitoring & schedulability analysis | [`stc-formal`](https://github.com/olamida/stc-formal), [`rtos-sched-lab`](https://github.com/olamida/rtos-sched-lab) |
-| Embedded C and fixed-point numerics | [`embedded-autonomy-sim`](https://github.com/olamida/embedded-autonomy-sim), [`iot-energy-lab`](https://github.com/olamida/iot-energy-lab) |
-| Low-power networking & routing | [`mesh-routing-sim`](https://github.com/olamida/mesh-routing-sim) |
-| Reproducible simulation & experiment design | all of the above — seeded experiments, `results/` CSVs and CI on every repository |
-
----
+All repositories study one question: *how do decentralized and edge systems stay dependable when resources are limited and faults are normal?* See [RESEARCH_MAP.md](https://github.com/olamida/olamida/blob/main/RESEARCH_MAP.md) for the map, and each README's Limitations for what the simulations cannot show. Everything is simulation so far; hardware validation on Silicon Labs EFR32MG21/MG24 boards is planned ([HARDWARE_PLAN.md](https://github.com/olamida/olamida/blob/main/HARDWARE_PLAN.md)).
 
 ## Background
 
@@ -66,6 +61,21 @@ Each skill below is backed by a public repository with code, seeded results and 
 
 **Daily:** Python · C/C++ · embedded firmware (ATmega/ARM) · OpenCV · Git
 **Learning in public:** ROS 2 · model predictive control · Signal Temporal Logic · control barrier functions
+
+## Skills demonstrated
+
+| Skill | Repository that shows it |
+|---|---|
+| Decentralized multi-agent coordination | `stc-corridors`, `pipeline-patrol-swarm` |
+| Formal safety and runtime verification | `stc-formal`, `rtos-sched-lab` |
+| Embedded C, fixed point and numerics | `embedded-autonomy-sim`, `iot-energy-lab` |
+| TinyML and quantisation | `tinyml-edge-lab`, `grid-edge-theft-detection`, `counter-uav-acoustic-lab` |
+| Firmware update safety and fault injection | `ota-power-loss-lab`, `intermittent-compute-lab` |
+| Low-power networking and routing | `mesh-routing-sim`, `iot-energy-lab` |
+| Navigation and sensing under denial | `gps-denied-nav-lab`, `counter-uav-acoustic-lab` |
+| Instruction-set simulation and toolchains | `riscv-iss-lab` |
+
+Every row is simulation evidence only; see each README's Limitations and [HARDWARE_PLAN.md](HARDWARE_PLAN.md).
 
 ## Contact
 
